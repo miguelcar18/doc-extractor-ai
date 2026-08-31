@@ -15,5 +15,28 @@
     },
     "optionalDependencies": {
         "@laravel/multiplex": "^0.4.1"
+    },
+    "name": "doc-extractor-ai",
+    "version": "1.0.0",
+    "description": "Proyecto desarrollado en Laravel con integración del SDK Stagehand, diseñado para automatizar el web scraping y la extracción de información en sitios web a partir de un archivo CSV.",
+    "main": "vite.config.js",
+    "directories": {
+        "test": "tests"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/miguelcar18/doc-extractor-ai.git"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "bugs": {
+        "url": "https://github.com/miguelcar18/doc-extractor-ai/issues"
+    },
+    "homepage": "https://github.com/miguelcar18/doc-extractor-ai#readme",
+    "dependencies": {
+        "@browserbasehq/stagehand": "^4.0.2",
+        "dotenv": "^17.4.2",
+        "zod": "^4.5.4"
     }
 }
